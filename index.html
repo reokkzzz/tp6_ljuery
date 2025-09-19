@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire d'inscription</title>
+
+    <link href="style.css" rel="stylesheet">
+
+</head>
+<body>
+    <form>
+        <h1>Formulaire d'inscription</h1>
+
+        <table>
+        <tr>
+            <td><label for="username">Nom D'Utilisateur: </label></td>
+            <td><input type="text" id="username" name="username"></td>
+        </tr>
+        <tr>
+            <td><label for="password">Mot de passe: </label></td>
+            <td><input type="password" id="password" name="password"></td>
+        </tr>
+        <tr>
+            <td><label for="confirm_password">Confirmation du Mot de passe: </label></td>
+            <td><input type="password" id="password" name="password"></td>
+        </tr>
+        <tr>
+            <td><label for="email">Email: </label></td>
+            <td><input type="email" id="email" name="email"></td>
+        </tr>
+        <tr>
+            <td><label for="date">Date de naissance: </label></td>
+            <td><input type="date" id="date" name="date"></td>
+        </tr>
+        <tr>
+            <td><label for="Genre">Genre: </label></td>
+            <td><input type="radio" id="radio" name="gender" value="Homme">Homme
+            <input type="radio" id="radio" name="gender" value="Femme">Femme
+            <input type="radio" id="radio" name="gender" value="Autre">Autre</td>
+        </tr>
+        </table>
+
+        <br>
+        <label>
+        <input type="checkbox" required checked >
+        <span>J'accepte le réglement général</span></input>
+        </label>
+
+        <input type="submit" value="Envoyer">
+    </form>
+</body>
+</html>

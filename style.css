@@ -1,0 +1,56 @@
+body{
+font-family: arial, sans-serif;
+background-color: rgb(20, 89, 89);
+margin: 0;
+padding: 0;
+text-align: center;}
+
+h1{
+color: rgb(190, 235, 141);}
+
+label{
+color: rgb(190, 235, 141);
+display: block;
+margin-bottom: 5px;
+font-weight: bold;}
+
+form{
+    background-color: rgb(43, 134, 161);
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba( 0, 0, 0, 2);
+}
+
+Input[type="text"], input[type="email"], textarea{
+width: 90%;
+padding: 10px;
+margin-bottom: 10px;
+border: 5px solid #ccc;
+border-radius: 30px;}
+
+Input[type="password"], input[type="password"]{
+width: 90%;
+padding: 10px;
+margin-bottom: 10px;
+border: 5px solid #ccc;
+border-radius: 30px;}
+
+Input [type="radio"], input[type="radio"] {
+color: rgb(192, 255, 124) }
+
+input[type="submit"]{
+background-color: rgb(255, 255, 255);
+color: #ca0000;
+border: none;
+padding: 10px 20px;
+border-radius: 3px;
+cursor: pointer; }
+
+input[type="submit"]:hover{
+background-color: rgb(255, 255, 255); }
+
+input[type="checkbox"]:not(:checked) + span { 
+color: red ;
+}
